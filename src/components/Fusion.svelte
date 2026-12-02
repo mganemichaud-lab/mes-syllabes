@@ -1,0 +1,62 @@
+<script lang="ts">
+  // Shows "m + a" sliding together into "ma": hear the vowel, see the merge, hear the syllable.
+  import { play } from '../lib/audio';
+  import { splitSyllable } from '../lib/data';
+  import { wait } from '../lib/random';
+  import Syllable from './Syllable.svelte';
+
+  let { syllable, run = 0 }: { syllable: string; run?: number } = $props();
+
+  const parts = $derived(splitSyllable(syllable));
+  let apart = $state(false);
+  let id = 0;
+
+  $effect(() => {
+    if (run) animate(syllable);
+  });
+
+  async function animate(s: string) {
+    const my = ++id;
+    const { onset, vowel } = splitSyllable(s);
+    if (!onset) return play(s);
+    apart = true;
+    await wait(350);
+    await play(vowel);
+    if (my !== id) return;
+    await wait(250);
+    apart = false;
+    await wait(450);
+    if (my === id) await play(s);
+  }
+</script>
+
+<span class="fusion" class:apart>
+  {#if parts.onset}
+    <Syllable text={parts.onset} /><span class="plus" aria-hidden="true">+</span><Syllable text={parts.vowel} />
+  {:else}
+    <Syllable text={syllable} />
+  {/if}
+</span>
+
+<style>
+  .fusion {
+    display: inline-flex;
+    align-items: baseline;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .plus {
+    display: inline-block;
+    width: 0;
+    overflow: hidden;
+    opacity: 0;
+    color: var(--muted);
+    font-size: 0.6em;
+    text-align: center;
+    transition: width 0.45s ease, opacity 0.3s;
+  }
+  .apart .plus {
+    width: 1.4em;
+    opacity: 1;
+  }
+</style>

@@ -1,0 +1,209 @@
+{
+  "vowels": ["a", "i", "o", "u", "é", "e"],
+  "lessons": [
+    {
+      "id": "voyelles",
+      "title": "Les voyelles",
+      "letters": ["a", "i", "o", "u", "é", "e"],
+      "syllables": ["a", "i", "o", "u", "é", "e"],
+      "pairs": [["é", "e"], ["i", "u"], ["o", "u"]],
+      "words": [
+        { "word": "ami", "split": ["a", "mi"] },
+        { "word": "idée", "split": ["i", "dée"] },
+        { "word": "olive", "split": ["o", "li", "ve"] },
+        { "word": "usine", "split": ["u", "si", "ne"] },
+        { "word": "école", "split": ["é", "co", "le"] }
+      ]
+    },
+    {
+      "id": "m",
+      "title": "La lettre m",
+      "letters": ["m"],
+      "syllables": ["ma", "mi", "mo", "mu", "mé", "me"],
+      "words": [
+        { "word": "madame", "split": ["ma", "da", "me"] },
+        { "word": "midi", "split": ["mi", "di"] },
+        { "word": "moto", "split": ["mo", "to"] },
+        { "word": "musique", "split": ["mu", "si", "que"] },
+        { "word": "médecin", "split": ["mé", "de", "cin"] },
+        { "word": "menu", "split": ["me", "nu"] }
+      ]
+    },
+    {
+      "id": "l",
+      "title": "La lettre l",
+      "letters": ["l"],
+      "syllables": ["la", "li", "lo", "lu", "lé", "le"],
+      "words": [
+        { "word": "lavabo", "split": ["la", "va", "bo"] },
+        { "word": "livre", "split": ["li", "vre"] },
+        { "word": "logement", "split": ["lo", "ge", "ment"] },
+        { "word": "lunettes", "split": ["lu", "net", "tes"] },
+        { "word": "légume", "split": ["lé", "gu", "me"] },
+        { "word": "leçon", "split": ["le", "çon"] }
+      ]
+    },
+    {
+      "id": "s",
+      "title": "La lettre s",
+      "letters": ["s"],
+      "syllables": ["sa", "si", "so", "su", "sé", "se"],
+      "words": [
+        { "word": "salade", "split": ["sa", "la", "de"] },
+        { "word": "sirop", "split": ["si", "rop"] },
+        { "word": "soleil", "split": ["so", "leil"] },
+        { "word": "sucre", "split": ["su", "cre"] },
+        { "word": "séjour", "split": ["sé", "jour"] },
+        { "word": "semaine", "split": ["se", "mai", "ne"] }
+      ]
+    },
+    {
+      "id": "f",
+      "title": "La lettre f",
+      "letters": ["f"],
+      "syllables": ["fa", "fi", "fo", "fu", "fé", "fe"],
+      "words": [
+        { "word": "famille", "split": ["fa", "mil", "le"] },
+        { "word": "fiche", "split": ["fi", "che"] },
+        { "word": "forêt", "split": ["fo", "rêt"] },
+        { "word": "fumée", "split": ["fu", "mée"] },
+        { "word": "février", "split": ["fé", "vri", "er"] },
+        { "word": "fenêtre", "split": ["fe", "nê", "tre"] }
+      ]
+    },
+    {
+      "id": "r",
+      "title": "La lettre r",
+      "letters": ["r"],
+      "syllables": ["ra", "ri", "ro", "ru", "ré", "re"],
+      "words": [
+        { "word": "radio", "split": ["ra", "di", "o"] },
+        { "word": "rideau", "split": ["ri", "deau"] },
+        { "word": "robe", "split": ["ro", "be"] },
+        { "word": "ruban", "split": ["ru", "ban"] },
+        { "word": "réunion", "split": ["ré", "u", "nion"] },
+        { "word": "repas", "split": ["re", "pas"] }
+      ]
+    },
+    {
+      "id": "n",
+      "title": "La lettre n",
+      "letters": ["n"],
+      "syllables": ["na", "ni", "no", "nu", "né", "ne"],
+      "pairs": [["ma", "na"], ["mi", "ni"], ["mo", "no"], ["mu", "nu"]],
+      "words": [
+        { "word": "nature", "split": ["na", "tu", "re"] },
+        { "word": "niveau", "split": ["ni", "veau"] },
+        { "word": "novembre", "split": ["no", "vem", "bre"] },
+        { "word": "numéro", "split": ["nu", "mé", "ro"] },
+        { "word": "neveu", "split": ["ne", "veu"] }
+      ]
+    },
+    {
+      "id": "v",
+      "title": "La lettre v",
+      "letters": ["v"],
+      "syllables": ["va", "vi", "vo", "vu", "vé", "ve"],
+      "pairs": [["fa", "va"], ["fi", "vi"], ["fo", "vo"], ["fé", "vé"]],
+      "words": [
+        { "word": "vacances", "split": ["va", "can", "ces"] },
+        { "word": "visite", "split": ["vi", "si", "te"] },
+        { "word": "vocabulaire", "split": ["vo", "ca", "bu", "lai", "re"] },
+        { "word": "vélo", "split": ["vé", "lo"] },
+        { "word": "venir", "split": ["ve", "nir"] }
+      ]
+    },
+    {
+      "id": "ch",
+      "title": "Les lettres ch",
+      "letters": ["ch"],
+      "syllables": ["cha", "chi", "cho", "chu", "ché", "che"],
+      "pairs": [["sa", "cha"], ["si", "chi"], ["so", "cho"], ["su", "chu"]],
+      "words": [
+        { "word": "chapeau", "split": ["cha", "peau"] },
+        { "word": "chimie", "split": ["chi", "mie"] },
+        { "word": "chocolat", "split": ["cho", "co", "lat"] },
+        { "word": "chute", "split": ["chu", "te"] },
+        { "word": "chéri", "split": ["ché", "ri"] },
+        { "word": "chemise", "split": ["che", "mi", "se"] }
+      ]
+    },
+    {
+      "id": "p",
+      "title": "La lettre p",
+      "letters": ["p"],
+      "syllables": ["pa", "pi", "po", "pu", "pé", "pe"],
+      "words": [
+        { "word": "papier", "split": ["pa", "pier"] },
+        { "word": "piano", "split": ["pi", "a", "no"] },
+        { "word": "police", "split": ["po", "li", "ce"] },
+        { "word": "public", "split": ["pu", "blic"] },
+        { "word": "pédale", "split": ["pé", "da", "le"] },
+        { "word": "petit", "split": ["pe", "tit"] }
+      ]
+    },
+    {
+      "id": "t",
+      "title": "La lettre t",
+      "letters": ["t"],
+      "syllables": ["ta", "ti", "to", "tu", "té", "te"],
+      "words": [
+        { "word": "taxi", "split": ["ta", "xi"] },
+        { "word": "ticket", "split": ["ti", "cket"] },
+        { "word": "tomate", "split": ["to", "ma", "te"] },
+        { "word": "tulipe", "split": ["tu", "li", "pe"] },
+        { "word": "téléphone", "split": ["té", "lé", "pho", "ne"] }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "La lettre b",
+      "letters": ["b"],
+      "syllables": ["ba", "bi", "bo", "bu", "bé", "be"],
+      "pairs": [["pa", "ba"], ["pi", "bi"], ["po", "bo"], ["pu", "bu"]],
+      "words": [
+        { "word": "banane", "split": ["ba", "na", "ne"] },
+        { "word": "bijou", "split": ["bi", "jou"] },
+        { "word": "bocal", "split": ["bo", "cal"] },
+        { "word": "bureau", "split": ["bu", "reau"] },
+        { "word": "bébé", "split": ["bé", "bé"] },
+        { "word": "besoin", "split": ["be", "soin"] }
+      ]
+    },
+    {
+      "id": "d",
+      "title": "La lettre d",
+      "letters": ["d"],
+      "syllables": ["da", "di", "do", "du", "dé", "de"],
+      "pairs": [["ta", "da"], ["ti", "di"], ["to", "do"], ["tu", "du"]],
+      "words": [
+        { "word": "date", "split": ["da", "te"] },
+        { "word": "dimanche", "split": ["di", "man", "che"] },
+        { "word": "domicile", "split": ["do", "mi", "ci", "le"] },
+        { "word": "durée", "split": ["du", "rée"] },
+        { "word": "décembre", "split": ["dé", "cem", "bre"] },
+        { "word": "demain", "split": ["de", "main"] }
+      ]
+    },
+    {
+      "id": "k",
+      "title": "La lettre k",
+      "letters": ["k"],
+      "syllables": ["ka", "ki", "ko", "ku", "ké"],
+      "words": [
+        { "word": "kayak", "split": ["ka", "yak"] },
+        { "word": "kilo", "split": ["ki", "lo"] }
+      ]
+    }
+  ],
+  "instructions": {
+    "decouvrir": "Clique sur une syllabe pour l'écouter.",
+    "ecouter": "Écoute. Choisis la syllabe que tu entends.",
+    "lire": "Lis la syllabe. Choisis le bon son.",
+    "trouver": "Trouve la syllabe dans le mot.",
+    "ecrire": "Écoute. Écris la syllabe.",
+    "dire": "Écoute. Répète. Enregistre ta voix.",
+    "pareil": "Écoute les deux syllabes. C'est pareil ou différent ?"
+  },
+  "tts": { "é": "et", "chu": "chue", "ché": "chez" }
+}
