@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Shows "m + a" sliding together into "ma": hear the vowel, see the merge, hear the syllable.
+  // Shows "m + ou" sliding together into "mou": hear the vowel sound, see the merge, hear the syllable.
   import { play } from '../lib/audio';
   import { splitSyllable } from '../lib/data';
   import { wait } from '../lib/random';
@@ -7,7 +7,11 @@
 
   let { syllable, run = 0 }: { syllable: string; run?: number } = $props();
 
-  const parts = $derived(splitSyllable(syllable));
+  // Consonant clusters stay together: "bl + a", "p + a + r".
+  const pieces = $derived.by(() => {
+    const { onset, vowel, coda } = splitSyllable(syllable);
+    return [onset, vowel, coda].filter(Boolean);
+  });
   let apart = $state(false);
   let id = 0;
 
@@ -17,8 +21,8 @@
 
   async function animate(s: string) {
     const my = ++id;
-    const { onset, vowel } = splitSyllable(s);
-    if (!onset) return play(s);
+    const { vowel } = splitSyllable(s);
+    if (pieces.length < 2) return play(s);
     apart = true;
     await wait(350);
     await play(vowel);
@@ -31,11 +35,9 @@
 </script>
 
 <span class="fusion" class:apart>
-  {#if parts.onset}
-    <Syllable text={parts.onset} /><span class="plus" aria-hidden="true">+</span><Syllable text={parts.vowel} />
-  {:else}
-    <Syllable text={syllable} />
-  {/if}
+  {#each pieces as piece, i (i)}
+    {#if i}<span class="plus" aria-hidden="true">+</span>{/if}<Syllable text={piece} />
+  {/each}
 </span>
 
 <style>

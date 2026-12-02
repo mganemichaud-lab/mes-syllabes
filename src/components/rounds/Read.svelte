@@ -11,7 +11,7 @@
 
   let { lesson, target, round, locked, onanswer }: RoundProps = $props();
 
-  const word = round % 2 === 1 ? wordFor(lesson, target) : undefined;
+  const word = round % 2 === 1 ? wordFor(lesson, target, 2) : undefined;
   const options = choices(lesson, target, 3);
   let selected = $state<string>();
   let picked = $state<number>();

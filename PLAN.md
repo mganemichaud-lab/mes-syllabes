@@ -53,5 +53,5 @@ Plus **Découvrir**: tap any syllable to hear it with an example word and photo 
 
 ## Phases
 1. **Phase 1:** learning-path steps 1–3, all four exercise types, Découvrir, mode tableau, lesson links, computer voice.
-2. **Phase 2:** steps 4–7 (complex sounds, clusters, words and sentences), photos, extra review of syllables students get wrong.
+2. **Phase 2:** steps 4–7 (complex sounds, clusters, words and sentences), photos, extra review of syllables students get wrong. *Done except photos (image source to decide).*
 3. **Phase 3:** class codes and teacher dashboard, printable worksheets, handwriting (to discuss), human recordings.

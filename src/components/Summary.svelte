@@ -1,6 +1,7 @@
 <script lang="ts">
   import ChevronRight from '@lucide/svelte/icons/chevron-right';
   import RotateCcw from '@lucide/svelte/icons/rotate-ccw';
+  import Target from '@lucide/svelte/icons/target';
   import { neighbours, type Lesson } from '../lib/data';
   import { href } from '../lib/router.svelte';
   import SpeakButton from './SpeakButton.svelte';
@@ -12,7 +13,15 @@
     results,
     scored,
     onrestart,
-  }: { lesson: Lesson; results: Result[]; scored: boolean; onrestart: () => void } = $props();
+    onreview,
+  }: {
+    lesson: Lesson;
+    results: Result[];
+    scored: boolean;
+    onrestart: () => void;
+    /** Present when the exercise can be replayed on the missed syllables only. */
+    onreview?: (syllables: string[]) => void;
+  } = $props();
 
   const right = $derived(results.filter((r) => r.ok).length);
   const missed = $derived([...new Map(results.filter((r) => !r.ok).map((r) => [r.label, r])).values()]);
@@ -37,7 +46,10 @@
   {/if}
 
   <div class="actions">
-    <button class="btn primary" onclick={onrestart}><RotateCcw size={24} /> Recommencer</button>
+    {#if missed.length && onreview}
+      <button class="btn primary" onclick={() => onreview(missed.map((r) => r.label))}><Target size={24} /> Revoir mes erreurs</button>
+    {/if}
+    <button class="btn" class:primary={!missed.length || !onreview} onclick={onrestart}><RotateCcw size={24} /> Recommencer</button>
     <a class="btn" href={href('lecon', lesson.id)}>Autre exercice</a>
     {#if next}
       <a class="btn" href={href('lecon', next.id)}>Leçon suivante <ChevronRight size={24} /></a>

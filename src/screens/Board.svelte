@@ -12,7 +12,7 @@
   import Volume2 from '@lucide/svelte/icons/volume-2';
   import { onMount } from 'svelte';
   import { play, preload } from '../lib/audio';
-  import { audioTexts, lessons, wordFor, type Lesson } from '../lib/data';
+  import { audioTexts, isText, lessons, lessonsIn, sections, wordFor, type Lesson } from '../lib/data';
   import { go, href } from '../lib/router.svelte';
   import Fusion from '../components/Fusion.svelte';
   import Syllable from '../components/Syllable.svelte';
@@ -70,7 +70,14 @@
   <header>
     <a class="tool" href={href()} aria-label="Accueil" title="Accueil"><House size={28} /></a>
     <select value={lesson.id} onchange={(e) => go('tableau', e.currentTarget.value)} aria-label="Leçon">
-      {#each lessons as l, i (l.id)}<option value={l.id}>{i + 1}. {l.title}</option>{/each}
+      {#each sections as section (section.id)}
+        {@const group = lessonsIn(section.id).filter((l) => !isText(l))}
+        {#if group.length}
+          <optgroup label={section.title}>
+            {#each group as l (l.id)}<option value={l.id}>{lessons.indexOf(l) + 1}. {l.title}</option>{/each}
+          </optgroup>
+        {/if}
+      {/each}
     </select>
     <button class="tool" onclick={fullscreen} aria-label="Plein écran" title="Plein écran"><Maximize size={26} /></button>
   </header>

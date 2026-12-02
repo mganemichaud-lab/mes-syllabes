@@ -1,198 +1,2469 @@
 {
-  "vowels": ["a", "i", "o", "u", "é", "e"],
+  "vowels": [
+    "a",
+    "i",
+    "o",
+    "u",
+    "é",
+    "e"
+  ],
   "lessons": [
     {
       "id": "voyelles",
       "title": "Les voyelles",
-      "letters": ["a", "i", "o", "u", "é", "e"],
-      "syllables": ["a", "i", "o", "u", "é", "e"],
-      "pairs": [["é", "e"], ["i", "u"], ["o", "u"]],
+      "letters": [
+        "a",
+        "i",
+        "o",
+        "u",
+        "é",
+        "e"
+      ],
+      "syllables": [
+        "a",
+        "i",
+        "o",
+        "u",
+        "é",
+        "e"
+      ],
+      "pairs": [
+        [
+          "é",
+          "e"
+        ],
+        [
+          "i",
+          "u"
+        ],
+        [
+          "o",
+          "u"
+        ]
+      ],
       "words": [
-        { "word": "ami", "split": ["a", "mi"] },
-        { "word": "idée", "split": ["i", "dée"] },
-        { "word": "olive", "split": ["o", "li", "ve"] },
-        { "word": "usine", "split": ["u", "si", "ne"] },
-        { "word": "école", "split": ["é", "co", "le"] }
-      ]
+        {
+          "word": "ami",
+          "split": [
+            "a",
+            "mi"
+          ]
+        },
+        {
+          "word": "idée",
+          "split": [
+            "i",
+            "dée"
+          ]
+        },
+        {
+          "word": "olive",
+          "split": [
+            "o",
+            "li",
+            "ve"
+          ]
+        },
+        {
+          "word": "usine",
+          "split": [
+            "u",
+            "si",
+            "ne"
+          ]
+        },
+        {
+          "word": "école",
+          "split": [
+            "é",
+            "co",
+            "le"
+          ]
+        }
+      ],
+      "section": "bases"
     },
     {
       "id": "m",
       "title": "La lettre m",
-      "letters": ["m"],
-      "syllables": ["ma", "mi", "mo", "mu", "mé", "me"],
+      "letters": [
+        "m"
+      ],
+      "syllables": [
+        "ma",
+        "mi",
+        "mo",
+        "mu",
+        "mé",
+        "me"
+      ],
       "words": [
-        { "word": "madame", "split": ["ma", "da", "me"] },
-        { "word": "midi", "split": ["mi", "di"] },
-        { "word": "moto", "split": ["mo", "to"] },
-        { "word": "musique", "split": ["mu", "si", "que"] },
-        { "word": "médecin", "split": ["mé", "de", "cin"] },
-        { "word": "menu", "split": ["me", "nu"] }
-      ]
+        {
+          "word": "madame",
+          "split": [
+            "ma",
+            "da",
+            "me"
+          ]
+        },
+        {
+          "word": "midi",
+          "split": [
+            "mi",
+            "di"
+          ]
+        },
+        {
+          "word": "moto",
+          "split": [
+            "mo",
+            "to"
+          ]
+        },
+        {
+          "word": "musique",
+          "split": [
+            "mu",
+            "si",
+            "que"
+          ]
+        },
+        {
+          "word": "médecin",
+          "split": [
+            "mé",
+            "de",
+            "cin"
+          ]
+        },
+        {
+          "word": "menu",
+          "split": [
+            "me",
+            "nu"
+          ]
+        }
+      ],
+      "section": "bases"
     },
     {
       "id": "l",
       "title": "La lettre l",
-      "letters": ["l"],
-      "syllables": ["la", "li", "lo", "lu", "lé", "le"],
+      "letters": [
+        "l"
+      ],
+      "syllables": [
+        "la",
+        "li",
+        "lo",
+        "lu",
+        "lé",
+        "le"
+      ],
       "words": [
-        { "word": "lavabo", "split": ["la", "va", "bo"] },
-        { "word": "livre", "split": ["li", "vre"] },
-        { "word": "logement", "split": ["lo", "ge", "ment"] },
-        { "word": "lunettes", "split": ["lu", "net", "tes"] },
-        { "word": "légume", "split": ["lé", "gu", "me"] },
-        { "word": "leçon", "split": ["le", "çon"] }
-      ]
+        {
+          "word": "lavabo",
+          "split": [
+            "la",
+            "va",
+            "bo"
+          ]
+        },
+        {
+          "word": "livre",
+          "split": [
+            "li",
+            "vre"
+          ]
+        },
+        {
+          "word": "logement",
+          "split": [
+            "lo",
+            "ge",
+            "ment"
+          ]
+        },
+        {
+          "word": "lunettes",
+          "split": [
+            "lu",
+            "net",
+            "tes"
+          ]
+        },
+        {
+          "word": "légume",
+          "split": [
+            "lé",
+            "gu",
+            "me"
+          ]
+        },
+        {
+          "word": "leçon",
+          "split": [
+            "le",
+            "çon"
+          ]
+        }
+      ],
+      "section": "bases"
     },
     {
       "id": "s",
       "title": "La lettre s",
-      "letters": ["s"],
-      "syllables": ["sa", "si", "so", "su", "sé", "se"],
+      "letters": [
+        "s"
+      ],
+      "syllables": [
+        "sa",
+        "si",
+        "so",
+        "su",
+        "sé",
+        "se"
+      ],
       "words": [
-        { "word": "salade", "split": ["sa", "la", "de"] },
-        { "word": "sirop", "split": ["si", "rop"] },
-        { "word": "soleil", "split": ["so", "leil"] },
-        { "word": "sucre", "split": ["su", "cre"] },
-        { "word": "séjour", "split": ["sé", "jour"] },
-        { "word": "semaine", "split": ["se", "mai", "ne"] }
-      ]
+        {
+          "word": "salade",
+          "split": [
+            "sa",
+            "la",
+            "de"
+          ]
+        },
+        {
+          "word": "sirop",
+          "split": [
+            "si",
+            "rop"
+          ]
+        },
+        {
+          "word": "soleil",
+          "split": [
+            "so",
+            "leil"
+          ]
+        },
+        {
+          "word": "sucre",
+          "split": [
+            "su",
+            "cre"
+          ]
+        },
+        {
+          "word": "séjour",
+          "split": [
+            "sé",
+            "jour"
+          ]
+        },
+        {
+          "word": "semaine",
+          "split": [
+            "se",
+            "mai",
+            "ne"
+          ]
+        }
+      ],
+      "section": "bases"
     },
     {
       "id": "f",
       "title": "La lettre f",
-      "letters": ["f"],
-      "syllables": ["fa", "fi", "fo", "fu", "fé", "fe"],
+      "letters": [
+        "f"
+      ],
+      "syllables": [
+        "fa",
+        "fi",
+        "fo",
+        "fu",
+        "fé",
+        "fe"
+      ],
       "words": [
-        { "word": "famille", "split": ["fa", "mil", "le"] },
-        { "word": "fiche", "split": ["fi", "che"] },
-        { "word": "forêt", "split": ["fo", "rêt"] },
-        { "word": "fumée", "split": ["fu", "mée"] },
-        { "word": "février", "split": ["fé", "vri", "er"] },
-        { "word": "fenêtre", "split": ["fe", "nê", "tre"] }
-      ]
+        {
+          "word": "famille",
+          "split": [
+            "fa",
+            "mil",
+            "le"
+          ]
+        },
+        {
+          "word": "fiche",
+          "split": [
+            "fi",
+            "che"
+          ]
+        },
+        {
+          "word": "forêt",
+          "split": [
+            "fo",
+            "rêt"
+          ]
+        },
+        {
+          "word": "fumée",
+          "split": [
+            "fu",
+            "mée"
+          ]
+        },
+        {
+          "word": "février",
+          "split": [
+            "fé",
+            "vri",
+            "er"
+          ]
+        },
+        {
+          "word": "fenêtre",
+          "split": [
+            "fe",
+            "nê",
+            "tre"
+          ]
+        }
+      ],
+      "section": "bases"
     },
     {
       "id": "r",
       "title": "La lettre r",
-      "letters": ["r"],
-      "syllables": ["ra", "ri", "ro", "ru", "ré", "re"],
+      "letters": [
+        "r"
+      ],
+      "syllables": [
+        "ra",
+        "ri",
+        "ro",
+        "ru",
+        "ré",
+        "re"
+      ],
       "words": [
-        { "word": "radio", "split": ["ra", "di", "o"] },
-        { "word": "rideau", "split": ["ri", "deau"] },
-        { "word": "robe", "split": ["ro", "be"] },
-        { "word": "ruban", "split": ["ru", "ban"] },
-        { "word": "réunion", "split": ["ré", "u", "nion"] },
-        { "word": "repas", "split": ["re", "pas"] }
-      ]
+        {
+          "word": "radio",
+          "split": [
+            "ra",
+            "di",
+            "o"
+          ]
+        },
+        {
+          "word": "rideau",
+          "split": [
+            "ri",
+            "deau"
+          ]
+        },
+        {
+          "word": "robe",
+          "split": [
+            "ro",
+            "be"
+          ]
+        },
+        {
+          "word": "ruban",
+          "split": [
+            "ru",
+            "ban"
+          ]
+        },
+        {
+          "word": "réunion",
+          "split": [
+            "ré",
+            "u",
+            "nion"
+          ]
+        },
+        {
+          "word": "repas",
+          "split": [
+            "re",
+            "pas"
+          ]
+        }
+      ],
+      "section": "bases"
     },
     {
       "id": "n",
       "title": "La lettre n",
-      "letters": ["n"],
-      "syllables": ["na", "ni", "no", "nu", "né", "ne"],
-      "pairs": [["ma", "na"], ["mi", "ni"], ["mo", "no"], ["mu", "nu"]],
+      "letters": [
+        "n"
+      ],
+      "syllables": [
+        "na",
+        "ni",
+        "no",
+        "nu",
+        "né",
+        "ne"
+      ],
+      "pairs": [
+        [
+          "ma",
+          "na"
+        ],
+        [
+          "mi",
+          "ni"
+        ],
+        [
+          "mo",
+          "no"
+        ],
+        [
+          "mu",
+          "nu"
+        ]
+      ],
       "words": [
-        { "word": "nature", "split": ["na", "tu", "re"] },
-        { "word": "niveau", "split": ["ni", "veau"] },
-        { "word": "novembre", "split": ["no", "vem", "bre"] },
-        { "word": "numéro", "split": ["nu", "mé", "ro"] },
-        { "word": "neveu", "split": ["ne", "veu"] }
-      ]
+        {
+          "word": "nature",
+          "split": [
+            "na",
+            "tu",
+            "re"
+          ]
+        },
+        {
+          "word": "niveau",
+          "split": [
+            "ni",
+            "veau"
+          ]
+        },
+        {
+          "word": "novembre",
+          "split": [
+            "no",
+            "vem",
+            "bre"
+          ]
+        },
+        {
+          "word": "numéro",
+          "split": [
+            "nu",
+            "mé",
+            "ro"
+          ]
+        },
+        {
+          "word": "neveu",
+          "split": [
+            "ne",
+            "veu"
+          ]
+        }
+      ],
+      "section": "bases"
     },
     {
       "id": "v",
       "title": "La lettre v",
-      "letters": ["v"],
-      "syllables": ["va", "vi", "vo", "vu", "vé", "ve"],
-      "pairs": [["fa", "va"], ["fi", "vi"], ["fo", "vo"], ["fé", "vé"]],
+      "letters": [
+        "v"
+      ],
+      "syllables": [
+        "va",
+        "vi",
+        "vo",
+        "vu",
+        "vé",
+        "ve"
+      ],
+      "pairs": [
+        [
+          "fa",
+          "va"
+        ],
+        [
+          "fi",
+          "vi"
+        ],
+        [
+          "fo",
+          "vo"
+        ],
+        [
+          "fé",
+          "vé"
+        ]
+      ],
       "words": [
-        { "word": "vacances", "split": ["va", "can", "ces"] },
-        { "word": "visite", "split": ["vi", "si", "te"] },
-        { "word": "vocabulaire", "split": ["vo", "ca", "bu", "lai", "re"] },
-        { "word": "vélo", "split": ["vé", "lo"] },
-        { "word": "venir", "split": ["ve", "nir"] }
-      ]
+        {
+          "word": "vacances",
+          "split": [
+            "va",
+            "can",
+            "ces"
+          ]
+        },
+        {
+          "word": "visite",
+          "split": [
+            "vi",
+            "si",
+            "te"
+          ]
+        },
+        {
+          "word": "vocabulaire",
+          "split": [
+            "vo",
+            "ca",
+            "bu",
+            "lai",
+            "re"
+          ]
+        },
+        {
+          "word": "vélo",
+          "split": [
+            "vé",
+            "lo"
+          ]
+        },
+        {
+          "word": "venir",
+          "split": [
+            "ve",
+            "nir"
+          ]
+        }
+      ],
+      "section": "bases"
     },
     {
       "id": "ch",
       "title": "Les lettres ch",
-      "letters": ["ch"],
-      "syllables": ["cha", "chi", "cho", "chu", "ché", "che"],
-      "pairs": [["sa", "cha"], ["si", "chi"], ["so", "cho"], ["su", "chu"]],
+      "letters": [
+        "ch"
+      ],
+      "syllables": [
+        "cha",
+        "chi",
+        "cho",
+        "chu",
+        "ché",
+        "che"
+      ],
+      "pairs": [
+        [
+          "sa",
+          "cha"
+        ],
+        [
+          "si",
+          "chi"
+        ],
+        [
+          "so",
+          "cho"
+        ],
+        [
+          "su",
+          "chu"
+        ]
+      ],
       "words": [
-        { "word": "chapeau", "split": ["cha", "peau"] },
-        { "word": "chimie", "split": ["chi", "mie"] },
-        { "word": "chocolat", "split": ["cho", "co", "lat"] },
-        { "word": "chute", "split": ["chu", "te"] },
-        { "word": "chéri", "split": ["ché", "ri"] },
-        { "word": "chemise", "split": ["che", "mi", "se"] }
-      ]
+        {
+          "word": "chapeau",
+          "split": [
+            "cha",
+            "peau"
+          ]
+        },
+        {
+          "word": "chimie",
+          "split": [
+            "chi",
+            "mie"
+          ]
+        },
+        {
+          "word": "chocolat",
+          "split": [
+            "cho",
+            "co",
+            "lat"
+          ]
+        },
+        {
+          "word": "chute",
+          "split": [
+            "chu",
+            "te"
+          ]
+        },
+        {
+          "word": "chéri",
+          "split": [
+            "ché",
+            "ri"
+          ]
+        },
+        {
+          "word": "chemise",
+          "split": [
+            "che",
+            "mi",
+            "se"
+          ]
+        }
+      ],
+      "section": "bases"
     },
     {
       "id": "p",
       "title": "La lettre p",
-      "letters": ["p"],
-      "syllables": ["pa", "pi", "po", "pu", "pé", "pe"],
+      "letters": [
+        "p"
+      ],
+      "syllables": [
+        "pa",
+        "pi",
+        "po",
+        "pu",
+        "pé",
+        "pe"
+      ],
       "words": [
-        { "word": "papier", "split": ["pa", "pier"] },
-        { "word": "piano", "split": ["pi", "a", "no"] },
-        { "word": "police", "split": ["po", "li", "ce"] },
-        { "word": "public", "split": ["pu", "blic"] },
-        { "word": "pédale", "split": ["pé", "da", "le"] },
-        { "word": "petit", "split": ["pe", "tit"] }
-      ]
+        {
+          "word": "papier",
+          "split": [
+            "pa",
+            "pier"
+          ]
+        },
+        {
+          "word": "piano",
+          "split": [
+            "pi",
+            "a",
+            "no"
+          ]
+        },
+        {
+          "word": "police",
+          "split": [
+            "po",
+            "li",
+            "ce"
+          ]
+        },
+        {
+          "word": "public",
+          "split": [
+            "pu",
+            "blic"
+          ]
+        },
+        {
+          "word": "pédale",
+          "split": [
+            "pé",
+            "da",
+            "le"
+          ]
+        },
+        {
+          "word": "petit",
+          "split": [
+            "pe",
+            "tit"
+          ]
+        }
+      ],
+      "section": "bases"
     },
     {
       "id": "t",
       "title": "La lettre t",
-      "letters": ["t"],
-      "syllables": ["ta", "ti", "to", "tu", "té", "te"],
+      "letters": [
+        "t"
+      ],
+      "syllables": [
+        "ta",
+        "ti",
+        "to",
+        "tu",
+        "té",
+        "te"
+      ],
       "words": [
-        { "word": "taxi", "split": ["ta", "xi"] },
-        { "word": "ticket", "split": ["ti", "cket"] },
-        { "word": "tomate", "split": ["to", "ma", "te"] },
-        { "word": "tulipe", "split": ["tu", "li", "pe"] },
-        { "word": "téléphone", "split": ["té", "lé", "pho", "ne"] }
-      ]
+        {
+          "word": "taxi",
+          "split": [
+            "ta",
+            "xi"
+          ]
+        },
+        {
+          "word": "ticket",
+          "split": [
+            "ti",
+            "cket"
+          ]
+        },
+        {
+          "word": "tomate",
+          "split": [
+            "to",
+            "ma",
+            "te"
+          ]
+        },
+        {
+          "word": "tulipe",
+          "split": [
+            "tu",
+            "li",
+            "pe"
+          ]
+        },
+        {
+          "word": "téléphone",
+          "split": [
+            "té",
+            "lé",
+            "pho",
+            "ne"
+          ]
+        }
+      ],
+      "section": "bases"
     },
     {
       "id": "b",
       "title": "La lettre b",
-      "letters": ["b"],
-      "syllables": ["ba", "bi", "bo", "bu", "bé", "be"],
-      "pairs": [["pa", "ba"], ["pi", "bi"], ["po", "bo"], ["pu", "bu"]],
+      "letters": [
+        "b"
+      ],
+      "syllables": [
+        "ba",
+        "bi",
+        "bo",
+        "bu",
+        "bé",
+        "be"
+      ],
+      "pairs": [
+        [
+          "pa",
+          "ba"
+        ],
+        [
+          "pi",
+          "bi"
+        ],
+        [
+          "po",
+          "bo"
+        ],
+        [
+          "pu",
+          "bu"
+        ]
+      ],
       "words": [
-        { "word": "banane", "split": ["ba", "na", "ne"] },
-        { "word": "bijou", "split": ["bi", "jou"] },
-        { "word": "bocal", "split": ["bo", "cal"] },
-        { "word": "bureau", "split": ["bu", "reau"] },
-        { "word": "bébé", "split": ["bé", "bé"] },
-        { "word": "besoin", "split": ["be", "soin"] }
-      ]
+        {
+          "word": "banane",
+          "split": [
+            "ba",
+            "na",
+            "ne"
+          ]
+        },
+        {
+          "word": "bijou",
+          "split": [
+            "bi",
+            "jou"
+          ]
+        },
+        {
+          "word": "bocal",
+          "split": [
+            "bo",
+            "cal"
+          ]
+        },
+        {
+          "word": "bureau",
+          "split": [
+            "bu",
+            "reau"
+          ]
+        },
+        {
+          "word": "bébé",
+          "split": [
+            "bé",
+            "bé"
+          ]
+        },
+        {
+          "word": "besoin",
+          "split": [
+            "be",
+            "soin"
+          ]
+        }
+      ],
+      "section": "bases"
     },
     {
       "id": "d",
       "title": "La lettre d",
-      "letters": ["d"],
-      "syllables": ["da", "di", "do", "du", "dé", "de"],
-      "pairs": [["ta", "da"], ["ti", "di"], ["to", "do"], ["tu", "du"]],
+      "letters": [
+        "d"
+      ],
+      "syllables": [
+        "da",
+        "di",
+        "do",
+        "du",
+        "dé",
+        "de"
+      ],
+      "pairs": [
+        [
+          "ta",
+          "da"
+        ],
+        [
+          "ti",
+          "di"
+        ],
+        [
+          "to",
+          "do"
+        ],
+        [
+          "tu",
+          "du"
+        ]
+      ],
       "words": [
-        { "word": "date", "split": ["da", "te"] },
-        { "word": "dimanche", "split": ["di", "man", "che"] },
-        { "word": "domicile", "split": ["do", "mi", "ci", "le"] },
-        { "word": "durée", "split": ["du", "rée"] },
-        { "word": "décembre", "split": ["dé", "cem", "bre"] },
-        { "word": "demain", "split": ["de", "main"] }
-      ]
+        {
+          "word": "date",
+          "split": [
+            "da",
+            "te"
+          ]
+        },
+        {
+          "word": "dimanche",
+          "split": [
+            "di",
+            "man",
+            "che"
+          ]
+        },
+        {
+          "word": "domicile",
+          "split": [
+            "do",
+            "mi",
+            "ci",
+            "le"
+          ]
+        },
+        {
+          "word": "durée",
+          "split": [
+            "du",
+            "rée"
+          ]
+        },
+        {
+          "word": "décembre",
+          "split": [
+            "dé",
+            "cem",
+            "bre"
+          ]
+        },
+        {
+          "word": "demain",
+          "split": [
+            "de",
+            "main"
+          ]
+        }
+      ],
+      "section": "bases"
     },
     {
       "id": "k",
       "title": "La lettre k",
-      "letters": ["k"],
-      "syllables": ["ka", "ki", "ko", "ku", "ké"],
+      "letters": [
+        "k"
+      ],
+      "syllables": [
+        "ka",
+        "ki",
+        "ko",
+        "ku",
+        "ké"
+      ],
       "words": [
-        { "word": "kayak", "split": ["ka", "yak"] },
-        { "word": "kilo", "split": ["ki", "lo"] }
+        {
+          "word": "kayak",
+          "split": [
+            "ka",
+            "yak"
+          ]
+        },
+        {
+          "word": "kilo",
+          "split": [
+            "ki",
+            "lo"
+          ]
+        }
+      ],
+      "section": "bases"
+    },
+    {
+      "id": "inversees",
+      "section": "inversees",
+      "title": "Syllabes à l'envers",
+      "letters": [
+        "al",
+        "or"
+      ],
+      "syllables": [
+        "al",
+        "il",
+        "ol",
+        "ul",
+        "ar",
+        "ir",
+        "or",
+        "ur"
+      ],
+      "pairs": [
+        [
+          "al",
+          "ar"
+        ],
+        [
+          "il",
+          "ir"
+        ],
+        [
+          "ol",
+          "or"
+        ],
+        [
+          "ul",
+          "ur"
+        ]
+      ],
+      "words": [
+        {
+          "word": "album",
+          "split": [
+            "al",
+            "bum"
+          ]
+        },
+        {
+          "word": "arbre",
+          "split": [
+            "ar",
+            "bre"
+          ]
+        },
+        {
+          "word": "ordinateur",
+          "split": [
+            "or",
+            "di",
+            "na",
+            "teur"
+          ]
+        },
+        {
+          "word": "urgence",
+          "split": [
+            "ur",
+            "gen",
+            "ce"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fermees",
+      "section": "inversees",
+      "title": "Syllabes fermées",
+      "letters": [
+        "par",
+        "sol"
+      ],
+      "syllables": [
+        "par",
+        "mar",
+        "tor",
+        "por",
+        "sol",
+        "bal",
+        "fil",
+        "mur",
+        "nor",
+        "sur"
+      ],
+      "pairs": [
+        [
+          "par",
+          "bar"
+        ],
+        [
+          "tor",
+          "dor"
+        ],
+        [
+          "fil",
+          "vil"
+        ]
+      ],
+      "words": [
+        {
+          "word": "parking",
+          "split": [
+            "par",
+            "king"
+          ]
+        },
+        {
+          "word": "marché",
+          "split": [
+            "mar",
+            "ché"
+          ]
+        },
+        {
+          "word": "tortue",
+          "split": [
+            "tor",
+            "tue"
+          ]
+        },
+        {
+          "word": "porte",
+          "split": [
+            "por",
+            "te"
+          ]
+        },
+        {
+          "word": "soldat",
+          "split": [
+            "sol",
+            "dat"
+          ]
+        },
+        {
+          "word": "balcon",
+          "split": [
+            "bal",
+            "con"
+          ]
+        },
+        {
+          "word": "filtre",
+          "split": [
+            "fil",
+            "tre"
+          ]
+        },
+        {
+          "word": "mur",
+          "split": [
+            "mur"
+          ]
+        },
+        {
+          "word": "normal",
+          "split": [
+            "nor",
+            "mal"
+          ]
+        },
+        {
+          "word": "surprise",
+          "split": [
+            "sur",
+            "pri",
+            "se"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ou",
+      "section": "complexes",
+      "title": "Le son ou",
+      "letters": [
+        "ou"
+      ],
+      "syllables": [
+        "ou",
+        "mou",
+        "lou",
+        "chou",
+        "pou",
+        "tou",
+        "bou",
+        "dou"
+      ],
+      "pairs": [
+        [
+          "mou",
+          "mu"
+        ],
+        [
+          "pou",
+          "pu"
+        ],
+        [
+          "tou",
+          "tu"
+        ],
+        [
+          "bou",
+          "bu"
+        ],
+        [
+          "lou",
+          "lu"
+        ]
+      ],
+      "words": [
+        {
+          "word": "ouvrir",
+          "split": [
+            "ou",
+            "vrir"
+          ]
+        },
+        {
+          "word": "moutarde",
+          "split": [
+            "mou",
+            "tar",
+            "de"
+          ]
+        },
+        {
+          "word": "louer",
+          "split": [
+            "lou",
+            "er"
+          ]
+        },
+        {
+          "word": "choucroute",
+          "split": [
+            "chou",
+            "crou",
+            "te"
+          ]
+        },
+        {
+          "word": "poubelle",
+          "split": [
+            "pou",
+            "bel",
+            "le"
+          ]
+        },
+        {
+          "word": "toujours",
+          "split": [
+            "tou",
+            "jours"
+          ]
+        },
+        {
+          "word": "boulanger",
+          "split": [
+            "bou",
+            "lan",
+            "ger"
+          ]
+        },
+        {
+          "word": "douche",
+          "split": [
+            "dou",
+            "che"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "on",
+      "section": "complexes",
+      "title": "Le son on",
+      "letters": [
+        "on"
+      ],
+      "syllables": [
+        "on",
+        "mon",
+        "lon",
+        "son",
+        "ton",
+        "bon",
+        "don",
+        "ron"
+      ],
+      "pairs": [
+        [
+          "mon",
+          "mo"
+        ],
+        [
+          "bon",
+          "bo"
+        ],
+        [
+          "son",
+          "so"
+        ],
+        [
+          "ton",
+          "to"
+        ]
+      ],
+      "words": [
+        {
+          "word": "oncle",
+          "split": [
+            "on",
+            "cle"
+          ]
+        },
+        {
+          "word": "montagne",
+          "split": [
+            "mon",
+            "ta",
+            "gne"
+          ]
+        },
+        {
+          "word": "salon",
+          "split": [
+            "sa",
+            "lon"
+          ]
+        },
+        {
+          "word": "maison",
+          "split": [
+            "mai",
+            "son"
+          ]
+        },
+        {
+          "word": "carton",
+          "split": [
+            "car",
+            "ton"
+          ]
+        },
+        {
+          "word": "bonbon",
+          "split": [
+            "bon",
+            "bon"
+          ]
+        },
+        {
+          "word": "donner",
+          "split": [
+            "don",
+            "ner"
+          ]
+        },
+        {
+          "word": "marron",
+          "split": [
+            "mar",
+            "ron"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "an",
+      "section": "complexes",
+      "title": "Les sons an et en",
+      "letters": [
+        "an",
+        "en"
+      ],
+      "syllables": [
+        "an",
+        "man",
+        "lan",
+        "pan",
+        "ran",
+        "en",
+        "ven",
+        "ten"
+      ],
+      "pairs": [
+        [
+          "man",
+          "mon"
+        ],
+        [
+          "lan",
+          "lon"
+        ],
+        [
+          "ran",
+          "ron"
+        ],
+        [
+          "pan",
+          "pon"
+        ]
+      ],
+      "words": [
+        {
+          "word": "année",
+          "split": [
+            "an",
+            "née"
+          ]
+        },
+        {
+          "word": "manger",
+          "split": [
+            "man",
+            "ger"
+          ]
+        },
+        {
+          "word": "lanterne",
+          "split": [
+            "lan",
+            "ter",
+            "ne"
+          ]
+        },
+        {
+          "word": "pantalon",
+          "split": [
+            "pan",
+            "ta",
+            "lon"
+          ]
+        },
+        {
+          "word": "orange",
+          "split": [
+            "o",
+            "ran",
+            "ge"
+          ]
+        },
+        {
+          "word": "enfant",
+          "split": [
+            "en",
+            "fant"
+          ]
+        },
+        {
+          "word": "vendredi",
+          "split": [
+            "ven",
+            "dre",
+            "di"
+          ]
+        },
+        {
+          "word": "tente",
+          "split": [
+            "ten",
+            "te"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in",
+      "section": "complexes",
+      "title": "Les sons in et ain",
+      "letters": [
+        "in",
+        "ain"
+      ],
+      "syllables": [
+        "in",
+        "fin",
+        "lin",
+        "vin",
+        "sin",
+        "main",
+        "pain",
+        "bain"
+      ],
+      "pairs": [
+        [
+          "fin",
+          "fan"
+        ],
+        [
+          "vin",
+          "ven"
+        ],
+        [
+          "lin",
+          "lan"
+        ],
+        [
+          "main",
+          "man"
+        ]
+      ],
+      "words": [
+        {
+          "word": "infirmier",
+          "split": [
+            "in",
+            "fir",
+            "mier"
+          ]
+        },
+        {
+          "word": "enfin",
+          "split": [
+            "en",
+            "fin"
+          ]
+        },
+        {
+          "word": "linge",
+          "split": [
+            "lin",
+            "ge"
+          ]
+        },
+        {
+          "word": "vin",
+          "split": [
+            "vin"
+          ]
+        },
+        {
+          "word": "cousin",
+          "split": [
+            "cou",
+            "sin"
+          ]
+        },
+        {
+          "word": "demain",
+          "split": [
+            "de",
+            "main"
+          ]
+        },
+        {
+          "word": "copain",
+          "split": [
+            "co",
+            "pain"
+          ]
+        },
+        {
+          "word": "bain",
+          "split": [
+            "bain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oi",
+      "section": "complexes",
+      "title": "Le son oi",
+      "letters": [
+        "oi"
+      ],
+      "syllables": [
+        "oi",
+        "moi",
+        "loi",
+        "roi",
+        "toi",
+        "voi",
+        "poi",
+        "boi"
+      ],
+      "pairs": [
+        [
+          "moi",
+          "mou"
+        ],
+        [
+          "toi",
+          "tou"
+        ],
+        [
+          "voi",
+          "vo"
+        ],
+        [
+          "poi",
+          "pou"
+        ]
+      ],
+      "words": [
+        {
+          "word": "oiseau",
+          "split": [
+            "oi",
+            "seau"
+          ]
+        },
+        {
+          "word": "moitié",
+          "split": [
+            "moi",
+            "tié"
+          ]
+        },
+        {
+          "word": "loisir",
+          "split": [
+            "loi",
+            "sir"
+          ]
+        },
+        {
+          "word": "roi",
+          "split": [
+            "roi"
+          ]
+        },
+        {
+          "word": "toilettes",
+          "split": [
+            "toi",
+            "let",
+            "tes"
+          ]
+        },
+        {
+          "word": "voiture",
+          "split": [
+            "voi",
+            "tu",
+            "re"
+          ]
+        },
+        {
+          "word": "poivre",
+          "split": [
+            "poi",
+            "vre"
+          ]
+        },
+        {
+          "word": "boire",
+          "split": [
+            "boi",
+            "re"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "au",
+      "section": "complexes",
+      "title": "Les sons au et eau",
+      "letters": [
+        "au",
+        "eau"
+      ],
+      "syllables": [
+        "au",
+        "eau",
+        "mau",
+        "sau",
+        "pau",
+        "chau",
+        "beau",
+        "peau"
+      ],
+      "pairs": [
+        [
+          "beau",
+          "bou"
+        ],
+        [
+          "sau",
+          "sou"
+        ],
+        [
+          "mau",
+          "mou"
+        ],
+        [
+          "peau",
+          "pou"
+        ]
+      ],
+      "words": [
+        {
+          "word": "auto",
+          "split": [
+            "au",
+            "to"
+          ]
+        },
+        {
+          "word": "eau",
+          "split": [
+            "eau"
+          ]
+        },
+        {
+          "word": "mauvais",
+          "split": [
+            "mau",
+            "vais"
+          ]
+        },
+        {
+          "word": "sauce",
+          "split": [
+            "sau",
+            "ce"
+          ]
+        },
+        {
+          "word": "pause",
+          "split": [
+            "pau",
+            "se"
+          ]
+        },
+        {
+          "word": "chaude",
+          "split": [
+            "chau",
+            "de"
+          ]
+        },
+        {
+          "word": "beaucoup",
+          "split": [
+            "beau",
+            "coup"
+          ]
+        },
+        {
+          "word": "peau",
+          "split": [
+            "peau"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "section": "complexes",
+      "title": "Les sons ai et ei",
+      "letters": [
+        "ai",
+        "ei"
+      ],
+      "syllables": [
+        "ai",
+        "mai",
+        "lai",
+        "fai",
+        "rai",
+        "tai",
+        "nei",
+        "rei"
+      ],
+      "pairs": [
+        [
+          "mai",
+          "mi"
+        ],
+        [
+          "fai",
+          "fi"
+        ],
+        [
+          "rai",
+          "ri"
+        ],
+        [
+          "tai",
+          "ti"
+        ]
+      ],
+      "words": [
+        {
+          "word": "aider",
+          "split": [
+            "ai",
+            "der"
+          ]
+        },
+        {
+          "word": "maison",
+          "split": [
+            "mai",
+            "son"
+          ]
+        },
+        {
+          "word": "laine",
+          "split": [
+            "lai",
+            "ne"
+          ]
+        },
+        {
+          "word": "faire",
+          "split": [
+            "fai",
+            "re"
+          ]
+        },
+        {
+          "word": "raisin",
+          "split": [
+            "rai",
+            "sin"
+          ]
+        },
+        {
+          "word": "fontaine",
+          "split": [
+            "fon",
+            "tai",
+            "ne"
+          ]
+        },
+        {
+          "word": "neige",
+          "split": [
+            "nei",
+            "ge"
+          ]
+        },
+        {
+          "word": "reine",
+          "split": [
+            "rei",
+            "ne"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eu",
+      "section": "complexes",
+      "title": "Le son eu",
+      "letters": [
+        "eu"
+      ],
+      "syllables": [
+        "eu",
+        "peu",
+        "feu",
+        "deu",
+        "meu",
+        "seu",
+        "veu",
+        "neu"
+      ],
+      "pairs": [
+        [
+          "peu",
+          "pou"
+        ],
+        [
+          "feu",
+          "fou"
+        ],
+        [
+          "deu",
+          "dou"
+        ],
+        [
+          "veu",
+          "vou"
+        ]
+      ],
+      "words": [
+        {
+          "word": "euro",
+          "split": [
+            "eu",
+            "ro"
+          ]
+        },
+        {
+          "word": "peu",
+          "split": [
+            "peu"
+          ]
+        },
+        {
+          "word": "feu",
+          "split": [
+            "feu"
+          ]
+        },
+        {
+          "word": "deuxième",
+          "split": [
+            "deu",
+            "xiè",
+            "me"
+          ]
+        },
+        {
+          "word": "meuble",
+          "split": [
+            "meu",
+            "ble"
+          ]
+        },
+        {
+          "word": "seulement",
+          "split": [
+            "seu",
+            "le",
+            "ment"
+          ]
+        },
+        {
+          "word": "neveu",
+          "split": [
+            "ne",
+            "veu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "section": "complexes",
+      "title": "La lettre c",
+      "letters": [
+        "c"
+      ],
+      "syllables": [
+        "ca",
+        "co",
+        "cu",
+        "ce",
+        "ci",
+        "ça"
+      ],
+      "words": [
+        {
+          "word": "café",
+          "split": [
+            "ca",
+            "fé"
+          ]
+        },
+        {
+          "word": "école",
+          "split": [
+            "é",
+            "co",
+            "le"
+          ]
+        },
+        {
+          "word": "cube",
+          "split": [
+            "cu",
+            "be"
+          ]
+        },
+        {
+          "word": "cerise",
+          "split": [
+            "ce",
+            "ri",
+            "se"
+          ]
+        },
+        {
+          "word": "cinéma",
+          "split": [
+            "ci",
+            "né",
+            "ma"
+          ]
+        },
+        {
+          "word": "façade",
+          "split": [
+            "fa",
+            "ça",
+            "de"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g",
+      "section": "complexes",
+      "title": "La lettre g",
+      "letters": [
+        "g"
+      ],
+      "syllables": [
+        "ga",
+        "go",
+        "gu",
+        "ge",
+        "gi"
+      ],
+      "pairs": [
+        [
+          "ca",
+          "ga"
+        ],
+        [
+          "co",
+          "go"
+        ],
+        [
+          "cu",
+          "gu"
+        ]
+      ],
+      "words": [
+        {
+          "word": "gare",
+          "split": [
+            "ga",
+            "re"
+          ]
+        },
+        {
+          "word": "gobelet",
+          "split": [
+            "go",
+            "be",
+            "let"
+          ]
+        },
+        {
+          "word": "figure",
+          "split": [
+            "fi",
+            "gu",
+            "re"
+          ]
+        },
+        {
+          "word": "genou",
+          "split": [
+            "ge",
+            "nou"
+          ]
+        },
+        {
+          "word": "girafe",
+          "split": [
+            "gi",
+            "ra",
+            "fe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phqu",
+      "section": "complexes",
+      "title": "Les sons ph et qu",
+      "letters": [
+        "ph",
+        "qu"
+      ],
+      "syllables": [
+        "pha",
+        "phi",
+        "pho",
+        "qua",
+        "qui",
+        "quo",
+        "que"
+      ],
+      "words": [
+        {
+          "word": "phare",
+          "split": [
+            "pha",
+            "re"
+          ]
+        },
+        {
+          "word": "photo",
+          "split": [
+            "pho",
+            "to"
+          ]
+        },
+        {
+          "word": "quatre",
+          "split": [
+            "qua",
+            "tre"
+          ]
+        },
+        {
+          "word": "équipe",
+          "split": [
+            "é",
+            "qui",
+            "pe"
+          ]
+        },
+        {
+          "word": "quotidien",
+          "split": [
+            "quo",
+            "ti",
+            "dien"
+          ]
+        },
+        {
+          "word": "musique",
+          "split": [
+            "mu",
+            "si",
+            "que"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gn",
+      "section": "complexes",
+      "title": "Le son gn",
+      "letters": [
+        "gn"
+      ],
+      "syllables": [
+        "gna",
+        "gne",
+        "gno",
+        "gnon"
+      ],
+      "words": [
+        {
+          "word": "signature",
+          "split": [
+            "si",
+            "gna",
+            "tu",
+            "re"
+          ]
+        },
+        {
+          "word": "montagne",
+          "split": [
+            "mon",
+            "ta",
+            "gne"
+          ]
+        },
+        {
+          "word": "ignorer",
+          "split": [
+            "i",
+            "gno",
+            "rer"
+          ]
+        },
+        {
+          "word": "champignon",
+          "split": [
+            "cham",
+            "pi",
+            "gnon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "groupes-l",
+      "section": "groupes",
+      "title": "bl, pl, cl, fl",
+      "letters": [
+        "bl",
+        "pl"
+      ],
+      "syllables": [
+        "bla",
+        "blé",
+        "pla",
+        "plu",
+        "cla",
+        "clé",
+        "fla",
+        "flo"
+      ],
+      "pairs": [
+        [
+          "bla",
+          "pla"
+        ],
+        [
+          "cla",
+          "gla"
+        ],
+        [
+          "flo",
+          "vlo"
+        ]
+      ],
+      "words": [
+        {
+          "word": "blague",
+          "split": [
+            "bla",
+            "gue"
+          ]
+        },
+        {
+          "word": "blé",
+          "split": [
+            "blé"
+          ]
+        },
+        {
+          "word": "plage",
+          "split": [
+            "pla",
+            "ge"
+          ]
+        },
+        {
+          "word": "plume",
+          "split": [
+            "plu",
+            "me"
+          ]
+        },
+        {
+          "word": "clavier",
+          "split": [
+            "cla",
+            "vier"
+          ]
+        },
+        {
+          "word": "clé",
+          "split": [
+            "clé"
+          ]
+        },
+        {
+          "word": "flacon",
+          "split": [
+            "fla",
+            "con"
+          ]
+        },
+        {
+          "word": "flocon",
+          "split": [
+            "flo",
+            "con"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "groupes-r1",
+      "section": "groupes",
+      "title": "br, pr, tr, dr",
+      "letters": [
+        "br",
+        "tr"
+      ],
+      "syllables": [
+        "bra",
+        "bri",
+        "pra",
+        "pri",
+        "tra",
+        "tri",
+        "dra",
+        "dro"
+      ],
+      "pairs": [
+        [
+          "bra",
+          "pra"
+        ],
+        [
+          "bri",
+          "pri"
+        ],
+        [
+          "tra",
+          "dra"
+        ],
+        [
+          "tri",
+          "dri"
+        ]
+      ],
+      "words": [
+        {
+          "word": "bravo",
+          "split": [
+            "bra",
+            "vo"
+          ]
+        },
+        {
+          "word": "brique",
+          "split": [
+            "bri",
+            "que"
+          ]
+        },
+        {
+          "word": "pratique",
+          "split": [
+            "pra",
+            "ti",
+            "que"
+          ]
+        },
+        {
+          "word": "prise",
+          "split": [
+            "pri",
+            "se"
+          ]
+        },
+        {
+          "word": "travail",
+          "split": [
+            "tra",
+            "vail"
+          ]
+        },
+        {
+          "word": "tricot",
+          "split": [
+            "tri",
+            "cot"
+          ]
+        },
+        {
+          "word": "drapeau",
+          "split": [
+            "dra",
+            "peau"
+          ]
+        },
+        {
+          "word": "droguerie",
+          "split": [
+            "dro",
+            "gue",
+            "rie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "groupes-r2",
+      "section": "groupes",
+      "title": "cr, gr, fr, vr",
+      "letters": [
+        "cr",
+        "fr"
+      ],
+      "syllables": [
+        "cra",
+        "cri",
+        "gra",
+        "gri",
+        "fra",
+        "fri",
+        "vra",
+        "vre"
+      ],
+      "pairs": [
+        [
+          "cra",
+          "gra"
+        ],
+        [
+          "cri",
+          "gri"
+        ],
+        [
+          "fra",
+          "vra"
+        ],
+        [
+          "fri",
+          "vri"
+        ]
+      ],
+      "words": [
+        {
+          "word": "cravate",
+          "split": [
+            "cra",
+            "va",
+            "te"
+          ]
+        },
+        {
+          "word": "écrire",
+          "split": [
+            "é",
+            "cri",
+            "re"
+          ]
+        },
+        {
+          "word": "gratuit",
+          "split": [
+            "gra",
+            "tuit"
+          ]
+        },
+        {
+          "word": "grimace",
+          "split": [
+            "gri",
+            "ma",
+            "ce"
+          ]
+        },
+        {
+          "word": "fragile",
+          "split": [
+            "fra",
+            "gi",
+            "le"
+          ]
+        },
+        {
+          "word": "frigo",
+          "split": [
+            "fri",
+            "go"
+          ]
+        },
+        {
+          "word": "ouvrage",
+          "split": [
+            "ou",
+            "vra",
+            "ge"
+          ]
+        },
+        {
+          "word": "livre",
+          "split": [
+            "li",
+            "vre"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gare",
+      "section": "textes",
+      "title": "À la gare",
+      "letters": [],
+      "syllables": [],
+      "words": [],
+      "sentences": [
+        "Je vais à la ga·re.",
+        "Le train part à mi·di.",
+        "J'a·chè·te un ti·cket.",
+        "Le train ar·ri·ve."
+      ]
+    },
+    {
+      "id": "marche",
+      "section": "textes",
+      "title": "Au marché",
+      "letters": [],
+      "syllables": [],
+      "words": [],
+      "sentences": [
+        "Sa·me·di, je vais au mar·ché.",
+        "J'a·chè·te des to·ma·tes.",
+        "Je prends aus·si du pain.",
+        "Ça coû·te dix francs."
+      ]
+    },
+    {
+      "id": "medecin",
+      "section": "textes",
+      "title": "Chez le médecin",
+      "letters": [],
+      "syllables": [],
+      "words": [],
+      "sentences": [
+        "J'ai mal à la tê·te.",
+        "Je té·lé·pho·ne au mé·de·cin.",
+        "Le ren·dez-vous est lun·di.",
+        "Je prends ma car·te d'as·su·ran·ce."
+      ]
+    },
+    {
+      "id": "cours",
+      "section": "textes",
+      "title": "Au cours de français",
+      "letters": [],
+      "syllables": [],
+      "words": [],
+      "sentences": [
+        "Le lun·di, je vais au cours.",
+        "Je lis des syl·la·bes.",
+        "J'é·cris des mots.",
+        "Je par·le fran·çais !"
       ]
     }
   ],
@@ -203,7 +2474,109 @@
     "trouver": "Trouve la syllabe dans le mot.",
     "ecrire": "Écoute. Écris la syllabe.",
     "dire": "Écoute. Répète. Enregistre ta voix.",
-    "pareil": "Écoute les deux syllabes. C'est pareil ou différent ?"
+    "pareil": "Écoute les deux syllabes. C'est pareil ou différent ?",
+    "lecture": "Clique sur un mot pour l'écouter."
   },
-  "tts": { "é": "et", "chu": "chue", "ché": "chez" }
+  "tts": {
+    "é": "et",
+    "chu": "chue",
+    "ché": "chez",
+    "al": "halle",
+    "ol": "olle",
+    "ul": "hulle",
+    "ar": "art",
+    "ir": "ire",
+    "ur": "hure",
+    "mar": "mare",
+    "tor": "tort",
+    "por": "port",
+    "nor": "nord",
+    "dor": "dort",
+    "ou": "où",
+    "lou": "loup",
+    "tou": "tout",
+    "bou": "boue",
+    "dou": "doux",
+    "lon": "long",
+    "ron": "rond",
+    "man": "ment",
+    "lan": "lent",
+    "pan": "pend",
+    "ran": "rang",
+    "ven": "vent",
+    "ten": "temps",
+    "pon": "pont",
+    "in": "hein",
+    "ain": "hein",
+    "sin": "saint",
+    "fan": "faon",
+    "oi": "oie",
+    "voi": "voix",
+    "poi": "pois",
+    "boi": "bois",
+    "au": "eau",
+    "mau": "maux",
+    "sau": "saut",
+    "pau": "pot",
+    "chau": "chaud",
+    "sou": "sous",
+    "ai": "aie",
+    "lai": "lait",
+    "fai": "fait",
+    "rai": "raie",
+    "tai": "taie",
+    "nei": "naît",
+    "rei": "raie",
+    "ei": "aie",
+    "eu": "eux",
+    "deu": "deux",
+    "meu": "meut",
+    "seu": "ceux",
+    "veu": "veut",
+    "neu": "nœud",
+    "vou": "vous",
+    "ci": "si",
+    "gi": "j'y",
+    "pha": "fa",
+    "phi": "fi",
+    "pho": "faux",
+    "qua": "ka",
+    "quo": "ko",
+    "gna": "nia",
+    "gne": "nieu",
+    "gno": "nio",
+    "pla": "plat",
+    "flo": "flot",
+    "bra": "bras",
+    "bri": "bris",
+    "pri": "prix",
+    "dra": "draps",
+    "gra": "gras",
+    "gri": "gris",
+    "fri": "frit",
+    "tra": "tras",
+    "dri": "drie"
+  },
+  "sections": [
+    {
+      "id": "bases",
+      "title": "Voyelles et consonnes"
+    },
+    {
+      "id": "inversees",
+      "title": "Syllabes à l'envers et fermées"
+    },
+    {
+      "id": "complexes",
+      "title": "Sons complexes"
+    },
+    {
+      "id": "groupes",
+      "title": "Groupes de consonnes"
+    },
+    {
+      "id": "textes",
+      "title": "Lire des phrases"
+    }
+  ]
 }

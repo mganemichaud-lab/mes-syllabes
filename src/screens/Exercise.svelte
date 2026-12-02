@@ -21,10 +21,11 @@
 
   const Round = { ecouter: Listen, lire: Read, ecrire: Write, dire: Say, pareil: Same }[type];
   const scored = type !== 'dire';
-  const total = scored ? 8 : lesson.syllables.length;
+  const ROUNDS = 8;
   const label = exercises.find((e) => e.id === type)?.label;
 
-  let targets = $state(rounds(lesson.syllables, total));
+  let targets = $state(rounds(lesson.syllables, scored ? ROUNDS : lesson.syllables.length));
+  const total = $derived(targets.length);
   let round = $state(0);
   let results = $state<Result[]>([]);
   let feedback = $state<Result>();
@@ -51,8 +52,9 @@
     round++;
   }
 
-  function restart() {
-    targets = rounds(lesson.syllables, total);
+  function restart(pool = lesson.syllables) {
+    const count = !scored ? pool.length : pool === lesson.syllables ? ROUNDS : Math.min(ROUNDS, Math.max(pool.length * 2, 4));
+    targets = rounds(pool, count);
     results = [];
     round = 0;
   }
@@ -70,7 +72,13 @@
     {/key}
     {#if feedback}<Feedback result={feedback} onnext={next} />{/if}
   {:else}
-    <Summary {lesson} {results} {scored} onrestart={restart} />
+    <Summary
+      {lesson}
+      {results}
+      {scored}
+      onrestart={() => restart()}
+      onreview={type === 'pareil' ? undefined : (missed) => restart(missed)}
+    />
   {/if}
 </main>
 

@@ -21,7 +21,7 @@
   });
 
   function add(letter: string) {
-    if (!answered && !locked && typed.length < 4) typed += letter;
+    if (!answered && !locked && typed.length < 6) typed += letter;
   }
 
   function erase() {
@@ -36,7 +36,7 @@
       ok: typed === target,
       label: target,
       play: () => play(target),
-      hint: accent ? 'Attention à l’accent : é' : undefined,
+      hint: accent ? 'Attention à l’accent.' : undefined,
     });
   }
 

@@ -3,7 +3,7 @@
   import ExternalLink from '@lucide/svelte/icons/external-link';
   import Presentation from '@lucide/svelte/icons/presentation';
   import QRCode from 'qrcode';
-  import { exercisesFor, lessons, type ExerciseId } from '../lib/data';
+  import { exercisesFor, isText, lessons, lessonsIn, sections, type ExerciseId } from '../lib/data';
   import { absolute, href } from '../lib/router.svelte';
   import ExerciseIcon from '../components/ExerciseIcon.svelte';
   import TopBar from '../components/TopBar.svelte';
@@ -37,13 +37,19 @@
 
   <section>
     <h2>1. Leçon</h2>
-    <div class="options">
-      {#each lessons as l, i (l.id)}
-        <button class="opt" class:on={l.id === lessonId} onclick={() => (lessonId = l.id)}>{i + 1}. {l.title}</button>
-      {/each}
-    </div>
+    {#each sections as section (section.id)}
+      <h3>{section.title}</h3>
+      <div class="options">
+        {#each lessonsIn(section.id) as l (l.id)}
+          <button class="opt" class:on={l.id === lessonId} onclick={() => (lessonId = l.id)}>
+            {lessons.indexOf(l) + 1}. {l.title}
+          </button>
+        {/each}
+      </div>
+    {/each}
   </section>
 
+  {#if !isText(lesson)}
   <section>
     <h2>2. Exercice</h2>
     <div class="options">
@@ -57,15 +63,19 @@
     </div>
   </section>
 
+  {/if}
+
   <section class="share">
     <div>
-      <h2>3. Partager avec la classe</h2>
+      <h2>{isText(lesson) ? '2' : '3'}. Partager avec la classe</h2>
       <p>Les élèves scannent le code avec l’iPad, ou ouvrent le lien.</p>
       <input class="link" readonly value={link} onfocus={(e) => e.currentTarget.select()} aria-label="Lien" />
       <div class="actions">
         <button class="btn primary" onclick={copy}><Copy size={22} /> {copied ? 'Copié !' : 'Copier le lien'}</button>
         <a class="btn" href={href(...parts)}><ExternalLink size={22} /> Ouvrir</a>
-        <a class="btn" href={href('tableau', lessonId)}><Presentation size={22} /> Mode tableau</a>
+        {#if !isText(lesson)}
+          <a class="btn" href={href('tableau', lessonId)}><Presentation size={22} /> Mode tableau</a>
+        {/if}
       </div>
       {#if local}
         <p class="warn">Le site tourne sur cet ordinateur seulement : le code QR marchera quand le site sera en ligne.</p>
@@ -90,6 +100,11 @@
   h2 {
     margin: 0 0 12px;
     font-size: 22px;
+  }
+  h3 {
+    margin: 14px 0 8px;
+    font-size: 17px;
+    color: var(--muted);
   }
   .options {
     display: flex;

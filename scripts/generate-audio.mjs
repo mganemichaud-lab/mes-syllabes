@@ -8,6 +8,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
+import { graphemes, isVowelGroup } from '../src/lib/graphemes.js';
 import { slug } from '../src/lib/slug.js';
 
 const run = promisify(execFile);
@@ -24,10 +25,20 @@ function spoken(text, kind) {
 }
 
 const items = new Map();
-const add = (text, kind) => items.has(text) || items.set(text, { kind, rate: kind === 'instruction' ? 170 : 140 });
+const RATES = { syllable: 140, word: 140, sentence: 150, instruction: 170 };
+const add = (text, kind) => text && !items.has(text) && items.set(text, { kind, rate: RATES[kind] });
 for (const lesson of data.lessons) {
-  lesson.syllables.forEach((s) => add(s, 'syllable'));
+  for (const s of [...lesson.syllables, ...(lesson.pairs ?? []).flat()]) {
+    add(s, 'syllable');
+    // The merge animation plays the vowel sound alone ("ou" in "mou").
+    graphemes(s).filter(isVowelGroup).forEach((g) => add(g, 'syllable'));
+  }
   lesson.words.forEach((w) => add(w.word, 'word'));
+  for (const sentence of lesson.sentences ?? []) {
+    const text = sentence.replaceAll('·', '');
+    add(text, 'sentence');
+    text.split(' ').forEach((w) => add(w.replace(/[.,!?;:«»]/g, ''), 'word'));
+  }
 }
 Object.values(data.instructions).forEach((t) => add(t, 'instruction'));
 
