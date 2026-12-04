@@ -18,6 +18,7 @@
     {#if result.ok}
       <span class="badge"><Check size={34} strokeWidth={3} /></span>
       <strong>Bravo !</strong>
+      {#if result.hint}<span class="hint">{result.hint}</span>{/if}
     {:else}
       <div class="answer">
         <span class="label">La bonne réponse :</span>

@@ -64,6 +64,31 @@ export function splitSyllable(s: string) {
   return { parts, onset: parts.slice(0, v).join(''), vowel: parts[v], coda: parts.slice(v + 1).join('') };
 }
 
+const SOUNDS: Record<string, string> = {
+  eau: 'o', au: 'o', ain: 'in', ein: 'in', ai: 'è', ei: 'è', ê: 'è', en: 'an',
+  ph: 'f', qu: 'k', ç: 's', y: 'i',
+};
+const SOFT = /^[eiyéèê]/;
+
+/**
+ * What a syllable sounds like, so spellings of the same sound compare equal:
+ * "pau" = "peau", "ca" = "ka" = "qua", "ce" = "se", "an" = "en", "me" = "meu".
+ */
+export function soundKey(s: string) {
+  const parts = graphemes(s.toLowerCase());
+  return parts
+    .map((g, i) => {
+      const next = parts[i + 1] ?? '';
+      if (g === 'c') return SOFT.test(next) ? 's' : 'k';
+      if (g === 'g') return SOFT.test(next) ? 'j' : 'g';
+      if (g === 'e' && i === parts.length - 1) return 'eu'; // the voice reads "me" as "meu"
+      return SOUNDS[g] ?? g;
+    })
+    .join('');
+}
+
+export const soundsAlike = (a: string, b: string) => a !== b && soundKey(a) === soundKey(b);
+
 /** An example word for the syllable; `minParts: 2` skips one-syllable words like "pain". */
 export function wordFor(lesson: Lesson, syllable: string, minParts = 1) {
   return lesson.words.find((w) => w.split.length >= minParts && w.split.includes(syllable));
@@ -77,17 +102,26 @@ export function earlierSyllables(lesson: Lesson) {
 /**
  * Answer choices: the target, other syllables of the lesson, and when possible
  * one earlier syllable that shares its vowel (ma / la) or its consonant (mou / mo).
+ * No two choices sound the same (pau / peau, ca / ka), so every question has one answer.
  */
 export function choices(lesson: Lesson, target: string, n: number) {
   const t = splitSyllable(target);
+  const keys = new Set([soundKey(target)]);
   const review = earlierSyllables(lesson).filter((s) => {
-    if (s === target || lesson.syllables.includes(s)) return false;
+    if (s === target || lesson.syllables.includes(s) || keys.has(soundKey(s))) return false;
     const o = splitSyllable(s);
     if (!o.onset && t.onset) return false; // don't offer a bare vowel against "mou"
     return (o.vowel === t.vowel && o.onset !== t.onset) || (o.onset === t.onset && o.onset !== '' && o.vowel !== t.vowel);
   });
   const picked = review.length && lesson.syllables.length >= n - 1 ? [sample(review)] : [];
-  const rest = shuffle(lesson.syllables.filter((s) => s !== target)).slice(0, n - 1 - picked.length);
+  picked.forEach((s) => keys.add(soundKey(s)));
+  const rest: string[] = [];
+  for (const s of shuffle(lesson.syllables)) {
+    if (rest.length === n - 1 - picked.length) break;
+    if (keys.has(soundKey(s))) continue;
+    keys.add(soundKey(s));
+    rest.push(s);
+  }
   return shuffle([target, ...picked, ...rest]);
 }
 

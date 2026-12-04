@@ -41,7 +41,7 @@
     results.push(r);
     feedback = r;
     chime(r.ok);
-    if (r.ok) timer = setTimeout(next, 1200);
+    if (r.ok && !r.hint) timer = setTimeout(next, 1200); // leave time to read a hint
     else timer = setTimeout(r.play, 600);
   }
 

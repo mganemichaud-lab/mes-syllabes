@@ -3,7 +3,7 @@
   import Delete from '@lucide/svelte/icons/delete';
   import { onMount } from 'svelte';
   import { play } from '../../lib/audio';
-  import { instructions, tilesFor } from '../../lib/data';
+  import { instructions, soundsAlike, tilesFor } from '../../lib/data';
   import Instruction from '../Instruction.svelte';
   import SpeakButton from '../SpeakButton.svelte';
   import Syllable from '../Syllable.svelte';
@@ -31,12 +31,14 @@
   function validate() {
     if (!typed || answered) return;
     answered = true;
-    const accent = typed !== target && plain(typed) === plain(target);
+    // "peau" for "pau" is right too: the student can't hear the difference.
+    const alike = soundsAlike(typed, target);
+    const accent = !alike && typed !== target && plain(typed) === plain(target);
     onanswer({
-      ok: typed === target,
+      ok: typed === target || alike,
       label: target,
       play: () => play(target),
-      hint: accent ? 'Attention à l’accent.' : undefined,
+      hint: alike ? `On peut aussi écrire « ${target} ».` : accent ? 'Attention à l’accent.' : undefined,
     });
   }
 
