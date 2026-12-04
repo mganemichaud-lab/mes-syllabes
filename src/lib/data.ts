@@ -15,8 +15,8 @@ export type Lesson = {
   /** Reading texts: sentences with syllables marked by "·". */
   sentences?: string[];
 };
-export type ExerciseId = 'decouvrir' | 'ecouter' | 'lire' | 'ecrire' | 'dire' | 'pareil';
-export type InstructionId = ExerciseId | 'trouver' | 'lecture';
+export type ExerciseId = 'decouvrir' | 'ecouter' | 'lire' | 'ecrire' | 'dire' | 'pareil' | 'grille';
+export type InstructionId = ExerciseId | 'trouver' | 'lecture' | 'defi';
 
 export const lessons = raw.lessons as Lesson[];
 export const sections = raw.sections as { id: string; title: string }[];
@@ -29,6 +29,7 @@ export const exercises: { id: ExerciseId; label: string }[] = [
   { id: 'ecrire', label: 'Écrire' },
   { id: 'dire', label: 'Dire' },
   { id: 'pareil', label: 'Pareil ?' },
+  { id: 'grille', label: 'Grille' },
 ];
 
 export const isText = (lesson: Lesson) => !!lesson.sentences;
@@ -126,6 +127,19 @@ export function choices(lesson: Lesson, target: string, n: number) {
 }
 
 const BASE_VOWELS = ['a', 'i', 'o', 'u', 'é', 'e'];
+
+/**
+ * The talking grid: this lesson's syllables, then review from the lessons just
+ * before it, newest first, up to `size` boxes, shuffled.
+ */
+export function gridFor(lesson: Lesson, size = 24) {
+  const i = syllableLessons.indexOf(lesson);
+  const pool = new Set<string>();
+  for (let j = i; j >= 0 && pool.size < size; j--) {
+    for (const s of syllableLessons[j].syllables) if (pool.size < size) pool.add(s);
+  }
+  return shuffle([...pool]);
+}
 
 /** Letter tiles for the writing exercise: letters used in this lesson and the one before, plus the vowels. */
 export function tilesFor(lesson: Lesson) {

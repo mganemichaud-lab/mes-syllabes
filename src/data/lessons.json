@@ -2475,7 +2475,9 @@
     "ecrire": "Écoute. Écris la syllabe.",
     "dire": "Écoute. Répète. Enregistre ta voix.",
     "pareil": "Écoute les deux syllabes. C'est pareil ou différent ?",
-    "lecture": "Clique sur un mot pour l'écouter."
+    "lecture": "Clique sur un mot pour l'écouter.",
+    "grille": "Clique sur une syllabe pour l'écouter.",
+    "defi": "Écoute. Trouve la syllabe dans la grille."
   },
   "tts": {
     "é": "et",

@@ -17,7 +17,7 @@
   import TopBar from '../components/TopBar.svelte';
   import type { Result } from '../components/types';
 
-  let { lesson, type }: { lesson: Lesson; type: Exclude<ExerciseId, 'decouvrir'> } = $props();
+  let { lesson, type }: { lesson: Lesson; type: Exclude<ExerciseId, 'decouvrir' | 'grille'> } = $props();
 
   const Round = { ecouter: Listen, lire: Read, ecrire: Write, dire: Say, pareil: Same }[type];
   const scored = type !== 'dire';

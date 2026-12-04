@@ -5,6 +5,7 @@
   import Board from './screens/Board.svelte';
   import Discover from './screens/Discover.svelte';
   import Exercise from './screens/Exercise.svelte';
+  import Grid from './screens/Grid.svelte';
   import Home from './screens/Home.svelte';
   import LessonScreen from './screens/Lesson.svelte';
   import Reading from './screens/Reading.svelte';
@@ -26,8 +27,10 @@
       <Reading {lesson} />
     {:else if p[2] === 'decouvrir'}
       <Discover {lesson} />
+    {:else if p[2] === 'grille'}
+      <Grid {lesson} />
     {:else if p[2] && isExercise(p[2])}
-      <Exercise {lesson} type={p[2] as Exclude<ExerciseId, 'decouvrir'>} />
+      <Exercise {lesson} type={p[2] as Exclude<ExerciseId, 'decouvrir' | 'grille'>} />
     {:else}
       <LessonScreen {lesson} />
     {/if}

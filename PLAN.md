@@ -34,6 +34,8 @@ A website for teenage and adult immigrants in Switzerland learning French, to pr
 
 Plus **Découvrir**: tap any syllable to hear it with an example word and photo (no score).
 
+Plus **Grille** (inspired by TABALI, which teachers like): up to 24 syllables from this lesson and the ones before, mixed. *Écouter*: tap to hear. *Défi*: hear a syllable and find it; the grid starts with 2 open boxes, opens one more per right answer and closes one per mistake, up to 16. Sound-alike boxes are never open together.
+
 ## Teacher features
 - **Mode tableau**: the teacher shows a lesson on the projector for whole-class practice (big syllables, audio, fusion animation).
 - **Lesson links**: the teacher chooses a lesson and exercise, and students open it directly (short link or QR code), so everyone works on the same thing.
