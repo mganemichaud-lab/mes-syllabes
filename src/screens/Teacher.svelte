@@ -1,6 +1,7 @@
 <script lang="ts">
   import Copy from '@lucide/svelte/icons/copy';
   import ExternalLink from '@lucide/svelte/icons/external-link';
+  import LayoutGrid from '@lucide/svelte/icons/layout-grid';
   import Presentation from '@lucide/svelte/icons/presentation';
   import QRCode from 'qrcode';
   import { exercisesFor, isText, lessons, lessonsIn, sections, type ExerciseId } from '../lib/data';
@@ -75,6 +76,7 @@
         <a class="btn" href={href(...parts)}><ExternalLink size={22} /> Ouvrir</a>
         {#if !isText(lesson)}
           <a class="btn" href={href('tableau', lessonId)}><Presentation size={22} /> Mode tableau</a>
+          <a class="btn" href="bavard.html#{lessonId}"><LayoutGrid size={22} /> Tableau bavard</a>
         {/if}
       </div>
       {#if local}

@@ -1,6 +1,7 @@
 <script lang="ts">
   import BookOpenText from '@lucide/svelte/icons/book-open-text';
   import GraduationCap from '@lucide/svelte/icons/graduation-cap';
+  import LayoutGrid from '@lucide/svelte/icons/layout-grid';
   import { isText, lessons, lessonsIn, sections } from '../lib/data';
   import { href } from '../lib/router.svelte';
   import Syllable from '../components/Syllable.svelte';
@@ -37,6 +38,7 @@
   {/each}
 
   <footer>
+    <a class="btn" href="bavard.html"><LayoutGrid size={24} /> Tableau bavard</a>
     <a class="btn" href={href('enseignant')}><GraduationCap size={24} /> Espace enseignant</a>
   </footer>
 </main>
@@ -133,7 +135,9 @@
   }
   footer {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
+    gap: 12px;
     margin-top: 40px;
   }
 </style>
