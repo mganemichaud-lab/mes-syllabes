@@ -10,6 +10,10 @@ npm run dev      # http://localhost:5173
 npm run build    # static site in dist/, ready for Netlify / Cloudflare Pages
 ```
 
+Two sites are built from the same lessons and audio:
+- `index.html`: the full site (lessons, six exercises, mode tableau, teacher page).
+- `bavard.html`: the tableau bavard, everything on one screen: a menu of grids, the talking grid with Écouter / Défi, and a timer. `bavard.html#ou` opens one grid directly.
+
 ## Content
 
 Everything lives in `src/data/lessons.json`: lessons, syllables, example words, confusable pairs and instructions.
